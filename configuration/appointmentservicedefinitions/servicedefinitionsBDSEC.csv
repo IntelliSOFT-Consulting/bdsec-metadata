@@ -6,3 +6,4 @@ Uuid,Void/Retire,Name,Description,Duration,Start Time,End Time,Max Load,Speciali
 ,,ENT Follow-up Consultation,Appointment for ENT Follow-up,15,,,,ENT,,,
 ,,ENT Procedure,Appointment for ENT Procedure,15,,,,ENT,,,
 f7cd1a67-a408-426d-aa32-603bf091b2dd,,Eye Surgery,Appointment for Eye Surgery,15,,,,Surgery,,,
+d6b9af11-2f49-40f7-ae22-9b6c5c6c412e,,Eye Follow-up,Appointment for eye clinic follow-up,15,,,,Ophthalmology,,,
